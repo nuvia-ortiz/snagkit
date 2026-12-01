@@ -1,9 +1,10 @@
 # Pendientes — Snagkit
 
-Revisado el 23-nov-2026.
+Revisado el 1-dic-2026.
 
 ## Estado comprobado
 - CI en verde. Última ejecución: 21-nov-2026.
+- GIF de demo en el README (`docs/demo.gif`, 1-dic-2026): grabar, usar la página y abrir el reporte ya relleno. Hecho con capturas de la extensión real.
 - Las cuatro funciones del Roadmap están hechas: informes de bugs, iniciar y pausar la grabación, probador de formularios y prueba de estrés de la interfaz.
 
 ## Lo que falta (del Roadmap del README)

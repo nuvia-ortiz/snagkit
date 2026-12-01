@@ -4,6 +4,8 @@
 
 Everything runs locally. Snagkit has no server, no account and makes no network requests of its own.
 
+![Snagkit demo: start recording, use the page, and open a bug report with the steps, the console error and the failed request already filled in](docs/demo.gif)
+
 **Figma file:** [the popup, the bug report and the form tester as editable Figma layers](https://www.figma.com/design/ObmWMEsx92GUrq2tEvKYsf/Snagkit-Diseno-de-la-extension) (view-only).
 
 <p align="center">
